@@ -1,0 +1,226 @@
+[
+  {
+    "id": "door-metal-a",
+    "shopId": "shop-doors",
+    "name": "Metal Door A",
+    "description": "Premium metal door with enhanced security features.",
+    "price": 33199,
+    "thumbnail": "/images/products/door_metal_a_1.png",
+    "model": "/models/door_metal_a.glb",
+    "specs": [
+      "Material: Steel",
+      "Height: 210cm",
+      "Width: 95cm"
+    ],
+    "dimensions": {
+      "width": 0.95,
+      "height": 2.10,
+      "depth": 0.05
+    },
+    "arScale": "fixed",
+    "images": [
+      "/images/products/door_metal_a_1.png",
+      "/images/products/door_metal_a_2.png",
+      "/images/products/door_metal_a_3.png"
+    ],
+    "colors": [
+      {
+        "name": "Dark Grey",
+        "value": "#4A4A4A"
+      },
+      {
+        "name": "Silver",
+        "value": "#C0C0C0"
+      },
+      {
+        "name": "Bronze",
+        "value": "#CD7F32"
+      }
+    ]
+  },
+  {
+    "id": "door-wood-a",
+    "shopId": "shop-doors",
+    "name": "Wooden Door A",
+    "description": "Classic wooden door with warm oak finish.",
+    "price": 20749,
+    "thumbnail": "/images/products/door_wood_1.png",
+    "model": "/models/door_wood_a.glb",
+    "specs": [
+      "Material: Oak",
+      "Height: 210cm",
+      "Width: 90cm"
+    ],
+    "dimensions": {
+      "width": 0.90,
+      "height": 2.10,
+      "depth": 0.05
+    },
+    "arScale": "fixed",
+    "images": [
+      "/images/products/door_wood_1.png",
+      "/images/products/door_wood_2.png",
+      "/images/products/door_wood_3.png",
+      "/images/products/door_wood_4.png"
+    ]
+  },
+  {
+    "id": "door-metal-b",
+    "shopId": "shop-doors",
+    "name": "Metal Door B",
+    "description": "Sturdy metal door with modern design.",
+    "price": 29009,
+    "thumbnail": "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764004381/glass-and-wooden-hybrid-main-door-design_h13muz.webp",
+    "model": "/models/door_metal_b.glb",
+    "specs": [
+      "Material: Steel",
+      "Height: 210cm",
+      "Width: 95cm"
+    ],
+    "dimensions": {
+      "width": 0.95,
+      "height": 2.10,
+      "depth": 0.05
+    },
+    "arScale": "fixed",
+    "images": [
+      "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764004381/glass-and-wooden-hybrid-main-door-design_h13muz.webp"
+    ]
+  },
+  {
+    "id": "tv-55",
+    "shopId": "shop-appliances",
+    "name": "Smart TV 55\"",
+    "description": "55-inch 4K Smart TV with HDR.",
+    "price": 66317,
+    "thumbnail": "/images/products/tv_new_1.png",
+    "model": "/models/strangertv4.glb",
+    "specs": [
+      "Screen: 55 inch",
+      "Resolution: 4K",
+      "Smart OS"
+    ],
+    "dimensions": {
+      "width": 1.23,
+      "height": 0.71,
+      "depth": 0.08
+    },
+    "arScale": "fixed",
+    "images": [
+      "/images/products/tv_new_1.png",
+      "/images/products/tv_new_2.png",
+      "/images/products/tv_new_3.png"
+    ]
+  },
+  {
+    "id": "fridge-300",
+    "shopId": "shop-appliances",
+    "name": "Fridge 300L",
+    "description": "Energy efficient 300L refrigerator.",
+    "price": 49799,
+    "thumbnail": "/images/products/fridge_cover.png",
+    "model": "/models/fridge.glb",
+    "specs": [
+      "Capacity: 300L",
+      "Energy Class: A++",
+      "Color: Silver"
+    ],
+    "dimensions": {
+      "width": 0.60,
+      "height": 1.65,
+      "depth": 0.65
+    },
+    "arScale": "fixed",
+    "images": [
+      "/images/products/fridge_cover.png",
+      "/images/products/fridge_1.png",
+      "/images/products/fridge_2.png",
+      "/images/products/fridge_3.png",
+      "/images/products/fridge_4.png"
+    ],
+    "colors": [
+      {
+        "name": "Silver",
+        "value": "#C0C0C0"
+      },
+      {
+        "name": "White",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Black Steel",
+        "value": "#2C2C2C"
+      }
+    ]
+  },
+  {
+    "id": "washing-7kg",
+    "shopId": "shop-appliances",
+    "name": "Washing Machine 7kg",
+    "description": "7kg front-load washing machine.",
+    "price": 35607,
+    "thumbnail": "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005368/1_5e0ae603-cfd5-404b-8a91-e076c7f834ab_1024x1024_dufskz.webp",
+    "model": "/models/washing_machine.glb",
+    "scale": "0.01 0.01 0.01",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.85,
+      "depth": 0.56
+    },
+    "arScale": "fixed",
+    "specs": [
+      "Capacity: 7kg",
+      "Spin Speed: 1200rpm",
+      "Energy Class: A"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005368/1_5e0ae603-cfd5-404b-8a91-e076c7f834ab_1024x1024_dufskz.webp"
+    ]
+  },
+  {
+    "id": "air-cooler",
+    "shopId": "shop-appliances",
+    "name": "Air Cooler",
+    "description": "Portable air cooler for rooms up to 30m².",
+    "price": 10789,
+    "thumbnail": "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005768/cooler-new-MA-v1695620884118_dhlxn2.png",
+    "model": "/models/air_cooler.glb",
+    "specs": [
+      "Coverage: 30m²",
+      "Water Tank: 10L",
+      "Speed Settings: 3"
+    ],
+    "dimensions": {
+      "width": 0.45,
+      "height": 0.95,
+      "depth": 0.40
+    },
+    "arScale": "fixed",
+    "images": [
+      "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005768/cooler-new-MA-v1695620884118_dhlxn2.png"
+    ]
+  },
+  {
+    "id": "ac-1ton",
+    "shopId": "shop-appliances",
+    "name": "AC 1 Ton",
+    "description": "Split AC 1 ton with inverter compressor.",
+    "price": 58017,
+    "thumbnail": "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005650/Picture2_x6ic3v.jpg",
+    "model": "/models/ac.glb",
+    "specs": [
+      "Capacity: 1 Ton",
+      "Inverter: Yes",
+      "Energy Class: A+"
+    ],
+    "dimensions": {
+      "width": 0.80,
+      "height": 0.29,
+      "depth": 0.23
+    },
+    "arScale": "fixed",
+    "images": [
+      "https://res.cloudinary.com/dmbek4ywu/image/upload/v1764005650/Picture2_x6ic3v.jpg"
+    ]
+  }
+]

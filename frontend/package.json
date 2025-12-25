@@ -1,0 +1,31 @@
+{
+  "name": "ar-commerce-demo-demo-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --experimental-https -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.1.0",
+    "@react-three/drei": "^9.105.0",
+    "@react-three/fiber": "^8.16.0",
+    "@react-three/xr": "^5.7.1",
+    "@types/three": "^0.181.0",
+    "autoprefixer": "^10.4.14",
+    "next": "14.0.0",
+    "postcss": "^8.4.21",
+    "qrcode.react": "^4.2.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^3.4.7",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "^18.16.19",
+    "@types/react": "^18.0.28",
+    "typescript": "^5.4.0"
+  }
+}

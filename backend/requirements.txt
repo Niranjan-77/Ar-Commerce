@@ -1,0 +1,9 @@
+fastapi==0.121.3
+uvicorn[standard]==0.22.0
+python-multipart==0.0.6
+pydantic==2.12.4
+Pillow==12.0.0
+ultralytics==8.3.39
+opencv-python-headless==4.10.0.84
+passlib[bcrypt]
+email-validator

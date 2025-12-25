@@ -1,0 +1,20 @@
+[
+    {
+        "id": "shop-doors",
+        "name": "Door World",
+        "description": "Premium doors for your home security and aesthetics.",
+        "thumbnail": "/images/door_shop_logo.jpg",
+        "rating": 4.5,
+        "deliveryTime": "30-40 mins",
+        "phone": "919940803034"
+    },
+    {
+        "id": "shop-appliances",
+        "name": "Home Appliances",
+        "description": "Top brand electronics and home appliances.",
+        "thumbnail": "/images/appliance_shop_logo.jpg",
+        "rating": 4.8,
+        "deliveryTime": "45-60 mins",
+        "phone": "919940803034"
+    }
+]
