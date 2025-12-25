@@ -23,3 +23,8 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Security
+*.pem
+*.key
+frontend/certificates/

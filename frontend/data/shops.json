@@ -6,7 +6,7 @@
         "thumbnail": "/images/door_shop_logo.jpg",
         "rating": 4.5,
         "deliveryTime": "30-40 mins",
-        "phone": "919940803034"
+        "phone": "0000000000"
     },
     {
         "id": "shop-appliances",
@@ -15,6 +15,6 @@
         "thumbnail": "/images/appliance_shop_logo.jpg",
         "rating": 4.8,
         "deliveryTime": "45-60 mins",
-        "phone": "919940803034"
+        "phone": "0000000000"
     }
 ]
